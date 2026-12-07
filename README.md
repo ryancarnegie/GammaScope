@@ -2,7 +2,7 @@
 
 A real-time options analytics terminal in Python and Dash. It scores a stock watchlist on about 20 signals every 5 seconds, maps dealer gamma exposure strike by strike across four option expiries, reads Level 2 order-book pressure through the Questrade API, and uses a small local AI model to tag *why* a ticker is moving.
 
-![GammaScope scanner](docs/scanner.jpg)
+![GammaScope scanner](scanner.jpg)
 <sub>Screenshots use sample data from the included design preview.</sub>
 
 ## Features
@@ -15,7 +15,7 @@ A real-time options analytics terminal in Python and Dash. It scores a stock wat
 - **Options flow and discovery:** a board of cheap, actively traded contracts with IV-crush warnings, and market-wide gainers, losers and most active names.
 - **Everything is logged** to CSV so signal thresholds can be backtested.
 
-![Dealer pack](docs/dealer-pack.jpg)
+![Dealer pack](dealer-pack.jpg)
 
 ## How it works
 
@@ -37,7 +37,7 @@ A single Python process. Background threads pull each data source on its own sch
 - **Measured, not guessed.** Every AI tag is logged, and `why_eval.py` scores the tags against hand-labeled headlines.
 - **Honest model.** Gamma exposure uses the standard simplified assumption about dealer positioning, so the sign and the location of the walls are the signal, not the exact dollar figures.
 
-![Candles with VWAP and EMA](docs/candles.jpg)
+![Candles with VWAP and EMA](candles.jpg)
 
 ## Try it without an account
 
